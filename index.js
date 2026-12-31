@@ -18,17 +18,24 @@ const texts = {
         hero_desc: "Transformamos ideas complejas en realidades tecnológicas simples y elegantes.",
 
         // Sección Historia & Stats
+        hist_title: "Nuestra Historia", 
         hist_text: "Nacimos con la visión de cerrar la brecha entre la creatividad y el código...",
         anos_experiencia: "Años de Experiencia",
         proyectos_exitosos: "Proyectos Exitosos",
         clientes_satisfechos: "Clientes Satisfechos",
 
         // Sección Servicios
+        serv_web_title: "Diseño Web",
+        serv_app_title: "Apps Móviles",
+        serv_seo_title: "SEO & Marketing",
         serv_web_desc: "Sitios modernos, rápidos y totalmente responsivos.",
         serv_app_desc: "Desarrollo nativo para iOS y Android con la mejor UX.",
         serv_seo_desc: "Posicionamos tu marca en los primeros lugares de Google.",
 
         // Sección Proyectos
+        project_1_title: "E-commerce Pro",
+        project_2_title: "Fitness App",
+        project_3_title: "Data Analytics",
         proyectos_desc: "Una muestra de nuestros trabajos más recientes y destacados.",
         project_1_desc: "Plataforma de ventas online.",
         project_2_desc: "Monitoreo de salud en tiempo real.",
@@ -38,6 +45,35 @@ const texts = {
         test_title: "Lo que dicen nuestros clientes",
         testimonial_1: "EL PROYECTO transformó nuestra idea en una app increíble. Muy profesionales.",
         testimonial_2: "El soporte técnico es de primer nivel. Siempre disponibles.",
+
+        // Cómo trabajamos
+        proc_title: "Cómo Trabajamos",
+        proc_desc: "Cuatro pasos para llevar tu idea a un producto funcionando.",
+        proc_1_title: "Diagnóstico",
+        proc_1_desc: "Conversamos sobre tu negocio, tus objetivos y el alcance del proyecto.",
+        proc_2_title: "Diseño",
+        proc_2_desc: "Definimos la estructura y la apariencia, y las ajustamos contigo.",
+        proc_3_title: "Desarrollo",
+        proc_3_desc: "Construimos tu sitio o app y lo probamos en celular y computadora.",
+        proc_4_title: "Entrega y soporte",
+        proc_4_desc: "Publicamos el proyecto y te damos soporte técnico después de la entrega.",
+
+        // Preguntas frecuentes
+        faq_title: "Preguntas Frecuentes",
+        faq_1_q: "¿Cuánto tarda un proyecto?",
+        faq_1_a: "Depende de la complejidad. Una landing page suele tardar 1 semana y una app completa, de 4 a 8 semanas.",
+        faq_2_q: "¿Cuánto cuesta?",
+        faq_2_a: "El precio depende de cada proyecto. Solicita una cotización en la página de Contacto para recibir un presupuesto exacto.",
+        faq_3_q: "¿Qué métodos de pago aceptan?",
+        faq_3_a: "Aceptamos transferencia bancaria, tarjeta de crédito o débito y PayPal.",
+        faq_4_q: "¿Los proyectos incluyen garantía?",
+        faq_4_a: "Sí. Todos nuestros proyectos incluyen garantía técnica y soporte después de la entrega.",
+        faq_5_q: "¿Ofrecen mantenimiento?",
+        faq_5_a: "Sí. Tenemos planes mensuales para que tu sitio se mantenga actualizado y seguro.",
+        faq_6_q: "¿Me ayudan con el hosting y el dominio?",
+        faq_6_a: "Sí. Te asesoramos para elegir y registrar tu dominio, y para contratar y configurar el hosting.",
+        faq_more: "¿Tienes otra duda?",
+        faq_link: "Escríbenos",
 
         // Sección Contacto
         contact_title: "Canales de Atención",
@@ -80,7 +116,13 @@ const texts = {
         // Footer
         footer_about: "Creamos soluciones digitales innovadoras para proyectos modernos.",
         footer_social: "Síguenos",
-        footer_rights: "Todos los derechos reservados."
+        footer_links: "Enlaces",
+
+        // Chatbot
+        chat_title: "Asistente Virtual",
+        chat_greeting: "¡Hola! Selecciona una opción o escribe tu duda:",
+        chat_placeholder: "Escribe un mensaje...",
+        footer_rights: "&copy; 2026 EL PROYECTO - Todos los derechos reservados."
     },
 
    en: {
@@ -99,17 +141,22 @@ const texts = {
         hero_desc: "We transform complex ideas into simple, elegant technological realities.",
 
         // History & Stats
+        hist_title: "Our History",
         hist_text: "We were born with the vision of bridging the gap between creativity and code...",
         anos_experiencia: "Years of Experience",
         proyectos_exitosos: "Successful Projects",
         clientes_satisfechos: "Satisfied Clients",
 
         // Services Section
+        serv_web_title: "Web Design",
+        serv_app_title: "Mobile Apps",
+        serv_seo_title: "SEO & Marketing",
         serv_web_desc: "Modern, fast, and fully responsive websites.",
         serv_app_desc: "Native development for iOS and Android with the best UX.",
         serv_seo_desc: "We position your brand in Google's top spots.",
 
         // Projects Section
+
         proyectos_desc: "A sample of our most recent and outstanding work.",
         project_1_desc: "Online sales platform.",
         project_2_desc: "Real-time health monitoring.",
@@ -119,6 +166,35 @@ const texts = {
         test_title: "What our clients say",
         testimonial_1: "EL PROYECTO transformed our idea into an incredible app. Very professional.",
         testimonial_2: "Technical support is top-notch. Always available.",
+
+        // Cómo trabajamos
+        proc_title: "How We Work",
+        proc_desc: "Four steps to turn your idea into a working product.",
+        proc_1_title: "Discovery",
+        proc_1_desc: "We talk about your business, your goals, and the scope of the project.",
+        proc_2_title: "Design",
+        proc_2_desc: "We define the structure and the look, and refine them with you.",
+        proc_3_title: "Development",
+        proc_3_desc: "We build your site or app and test it on phones and computers.",
+        proc_4_title: "Launch and support",
+        proc_4_desc: "We publish the project and provide technical support after delivery.",
+
+        // Preguntas frecuentes
+        faq_title: "Frequently Asked Questions",
+        faq_1_q: "How long does a project take?",
+        faq_1_a: "It depends on complexity. A landing page usually takes 1 week, and a full app takes 4 to 8 weeks.",
+        faq_2_q: "How much does it cost?",
+        faq_2_a: "The price depends on each project. Request a quote on the Contact page to get an exact figure.",
+        faq_3_q: "Which payment methods do you accept?",
+        faq_3_a: "We accept bank transfers, credit or debit cards, and PayPal.",
+        faq_4_q: "Do projects include a warranty?",
+        faq_4_a: "Yes. All our projects include a technical warranty and support after delivery.",
+        faq_5_q: "Do you offer maintenance?",
+        faq_5_a: "Yes. We have monthly plans to keep your site updated and secure.",
+        faq_6_q: "Can you help me with hosting and a domain?",
+        faq_6_a: "Yes. We help you choose and register your domain, and set up your hosting.",
+        faq_more: "Have another question?",
+        faq_link: "Write to us",
 
         // Contact Section
         contact_title: "Customer Service Channels",
@@ -161,7 +237,13 @@ const texts = {
         // Footer
         footer_about: "We create innovative digital solutions for modern projects.",
         footer_social: "Follow us",
-        footer_rights: "All rights reserved."
+        footer_links: "Links",
+
+        // Chatbot
+        chat_title: "Virtual Assistant",
+        chat_greeting: "Hi! Choose an option or type your question:",
+        chat_placeholder: "Type a message...",
+        footer_rights: "&copy; 2026 EL PROYECTO - All rights reserved."
     },
 
     fr: {
@@ -180,17 +262,24 @@ const texts = {
         hero_desc: "Nous transformons des idées complexes en réalités technologiques simples et élégantes.",
 
         // Histoire & Stats
+        hist_title: "Notre Histoire",
         hist_text: "Nous sommes nés avec la vision de combler le fossé entre la créativité et le code...",
         anos_experiencia: "Années d'Expérience",
         proyectos_exitosos: "Projets Réussis",
         clientes_satisfechos: "Clients Satisfaits",
 
         // Section Services
+        serv_web_title: "Conception Web",
+        serv_app_title: "Apps Mobiles",
+        serv_seo_title: "SEO & Marketing",
         serv_web_desc: "Sites web modernes, rapides et entièrement responsifs.",
         serv_app_desc: "Développement natif pour iOS et Android avec la meilleure UX.",
         serv_seo_desc: "Nous positionnons votre marque dans les premiers rangs de Google.",
 
         // Section Projets
+        proyectos_1_title: "E-commerce Pro",
+        proyectos_2_title: "Fitness App",
+        proyectos_3_title: "Data Analytics",
         proyectos_desc: "Un aperçu de nos travaux les plus récents et les plus remarquables.",
         project_1_desc: "Plateforme de vente en ligne.",
         project_2_desc: "Suivi de santé en temps réel.",
@@ -200,6 +289,35 @@ const texts = {
         test_title: "Ce que disent nos clients",
         testimonial_1: "EL PROYECTO a transformé notre idée en une application incroyable. Très professionnel.",
         testimonial_2: "Le support technique est de premier ordre. Toujours disponible.",
+
+        // Cómo trabajamos
+        proc_title: "Notre Méthode",
+        proc_desc: "Quatre étapes pour transformer votre idée en un produit qui fonctionne.",
+        proc_1_title: "Diagnostic",
+        proc_1_desc: "Nous parlons de votre entreprise, de vos objectifs et du périmètre du projet.",
+        proc_2_title: "Conception",
+        proc_2_desc: "Nous définissons la structure et l'apparence, puis nous les ajustons avec vous.",
+        proc_3_title: "Développement",
+        proc_3_desc: "Nous créons votre site ou votre application et le testons sur mobile et ordinateur.",
+        proc_4_title: "Livraison et support",
+        proc_4_desc: "Nous publions le projet et assurons le support technique après la livraison.",
+
+        // Preguntas frecuentes
+        faq_title: "Questions Fréquentes",
+        faq_1_q: "Combien de temps dure un projet ?",
+        faq_1_a: "Cela dépend de la complexité. Une landing page prend généralement 1 semaine et une application complète, de 4 à 8 semaines.",
+        faq_2_q: "Combien ça coûte ?",
+        faq_2_a: "Le prix dépend de chaque projet. Demandez un devis sur la page Contact pour recevoir un montant exact.",
+        faq_3_q: "Quels moyens de paiement acceptez-vous ?",
+        faq_3_a: "Nous acceptons les virements bancaires, les cartes de crédit ou de débit et PayPal.",
+        faq_4_q: "Les projets incluent-ils une garantie ?",
+        faq_4_a: "Oui. Tous nos projets incluent une garantie technique et un support après la livraison.",
+        faq_5_q: "Proposez-vous la maintenance ?",
+        faq_5_a: "Oui. Nous avons des forfaits mensuels pour garder votre site à jour et sécurisé.",
+        faq_6_q: "M'aidez-vous avec l'hébergement et le domaine ?",
+        faq_6_a: "Oui. Nous vous aidons à choisir et enregistrer votre domaine, et à configurer l'hébergement.",
+        faq_more: "Vous avez une autre question ?",
+        faq_link: "Écrivez-nous",
 
         // Section Contact
         contact_title: "Canaux de Service Client",
@@ -242,22 +360,15 @@ const texts = {
         // Footer
         footer_about: "Nous créons des solutions numériques innovantes pour des projets modernes.",
         footer_social: "Suivez-nous",
-        footer_rights: "Tous droits réservés."
+        footer_links: "Liens",
+
+        // Chatbot
+        chat_title: "Assistant virtuel",
+        chat_greeting: "Bonjour ! Choisissez une option ou écrivez votre question :",
+        chat_placeholder: "Écrivez un message...",
+        footer_rights: "&copy; 2026 EL PROYECTO - Tous droits réservés."
     }
 };
-
-const langSelect = document.getElementById('lang-select');
-if (langSelect) {
-    langSelect.addEventListener('change', (e) => {
-        const lang = e.target.value;
-        document.querySelectorAll('[data-key]').forEach(elemento => {
-            const key = elemento.getAttribute('data-key');
-            if (texts[lang][key]) {
-                elemento.innerHTML = texts[lang][key];
-            }
-        });
-    });
-}
 
 const botResponses = {
     es: {
@@ -399,6 +510,111 @@ function changeLanguage(lang) {
     });
     document.documentElement.lang = lang;
     updateQuickReplies(lang);
+    actualizarSelectorIdioma(lang);
+}
+
+/* Selector de idioma: sustituye la lista nativa por una con el diseño del sitio.
+   El <select> original sigue guardando el idioma activo. */
+const nombresIdioma = { es: "Español", en: "English", fr: "Français" };
+const etiquetaIdioma = { es: "Idioma", en: "Language", fr: "Langue" };
+
+function actualizarSelectorIdioma(lang) {
+    const boton = document.querySelector('.lang-trigger');
+    if (!boton) return;
+    boton.querySelector('.lang-code').textContent = lang.toUpperCase();
+    boton.setAttribute('aria-label', `${etiquetaIdioma[lang]}: ${nombresIdioma[lang]}`);
+    const lista = document.getElementById('lang-list');
+    lista.setAttribute('aria-label', etiquetaIdioma[lang]);
+    lista.querySelectorAll('.lang-option').forEach(opcion => {
+        opcion.setAttribute('aria-selected', String(opcion.dataset.lang === lang));
+    });
+}
+
+function iniciarSelectorIdioma(select) {
+    const contenedor = select.closest('.lang-container');
+    if (!contenedor) return;
+
+    const boton = document.createElement('button');
+    boton.type = 'button';
+    boton.className = 'lang-trigger';
+    boton.setAttribute('aria-haspopup', 'listbox');
+    boton.setAttribute('aria-expanded', 'false');
+    boton.setAttribute('aria-controls', 'lang-list');
+    boton.innerHTML = '<i class="fas fa-globe" aria-hidden="true"></i><span class="lang-code"></span><i class="fas fa-chevron-down lang-arrow" aria-hidden="true"></i>';
+
+    const lista = document.createElement('ul');
+    lista.id = 'lang-list';
+    lista.className = 'lang-list';
+    lista.setAttribute('role', 'listbox');
+    [...select.options].forEach(({ value }) => {
+        const opcion = document.createElement('li');
+        opcion.className = 'lang-option';
+        opcion.dataset.lang = value;
+        opcion.lang = value;
+        opcion.tabIndex = -1;
+        opcion.setAttribute('role', 'option');
+        opcion.innerHTML = `<span>${nombresIdioma[value]}</span><i class="fas fa-check" aria-hidden="true"></i>`;
+        lista.appendChild(opcion);
+    });
+
+    contenedor.querySelector('.fa-globe')?.remove();
+    contenedor.append(boton, lista);
+    contenedor.classList.add('lang-custom');
+    const opciones = [...lista.children];
+
+    const cerrar = (devolverFoco) => {
+        contenedor.classList.remove('open');
+        boton.setAttribute('aria-expanded', 'false');
+        if (devolverFoco) boton.focus();
+    };
+    const abrir = () => {
+        // No dejar abiertos a la vez el menú móvil y el de idioma
+        if (document.querySelector('.main-header.menu-open')) document.getElementById('menu-toggle').click();
+        contenedor.classList.add('open');
+        boton.setAttribute('aria-expanded', 'true');
+        (opciones.find(o => o.dataset.lang === select.value) || opciones[0]).focus();
+    };
+    const elegir = (opcion) => {
+        select.value = opcion.dataset.lang;
+        select.dispatchEvent(new Event('change'));
+        cerrar(true);
+    };
+
+    boton.addEventListener('click', () => contenedor.classList.contains('open') ? cerrar(true) : abrir());
+    boton.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+            e.preventDefault();
+            abrir();
+        }
+    });
+    lista.addEventListener('click', (e) => {
+        const opcion = e.target.closest('.lang-option');
+        if (opcion) elegir(opcion);
+    });
+    lista.addEventListener('keydown', (e) => {
+        const i = opciones.indexOf(document.activeElement);
+        const destino = {
+            ArrowDown: (i + 1) % opciones.length,
+            ArrowUp: (i - 1 + opciones.length) % opciones.length,
+            Home: 0,
+            End: opciones.length - 1
+        }[e.key];
+
+        if (destino !== undefined) {
+            e.preventDefault();
+            opciones[destino].focus();
+        } else if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            if (i >= 0) elegir(opciones[i]);
+        } else if (e.key === 'Escape') {
+            cerrar(true);
+        } else if (e.key === 'Tab') {
+            cerrar(false);
+        }
+    });
+    document.addEventListener('click', (e) => {
+        if (!contenedor.contains(e.target)) cerrar(false);
+    });
 }
 
 function updateQuickReplies(lang) {
@@ -464,49 +680,73 @@ function toggleChat() {
     }
 }
 
+// Quita acentos y mayúsculas para comparar ("Cotización" -> "cotizacion")
+function normalizarTexto(texto) {
+    return texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
+// La palabra clave debe iniciar una palabra ("precio" detecta "precios").
+// Las de 1 o 2 letras ("ia", "hi") deben coincidir completas.
+function contienePalabra(texto, clave) {
+    const final = clave.length <= 2 ? '(?![a-z0-9])' : '';
+    return new RegExp(`(^|[^a-z0-9])${normalizarTexto(clave)}${final}`).test(texto);
+}
+
+// Busca primero en el idioma actual y después en los demás
+function buscarRespuesta(mensaje, idiomaActual) {
+    const texto = normalizarTexto(mensaje);
+    const idiomas = [idiomaActual, ...Object.keys(botResponses).filter(l => l !== idiomaActual)];
+
+    for (const idioma of idiomas) {
+        for (const clave in botResponses[idioma]) {
+            if (clave !== 'default' && contienePalabra(texto, clave)) {
+                return { idioma, respuesta: botResponses[idioma][clave] };
+            }
+        }
+    }
+    return { idioma: idiomaActual, respuesta: botResponses[idiomaActual]["default"] };
+}
+
+function agregarMensajeBot(container, texto) {
+    const p = document.createElement('p');
+    p.className = 'bot-msg';
+    p.textContent = texto;
+    container.appendChild(p);
+    container.scrollTop = container.scrollHeight;
+    return p;
+}
+
 function sendMessage() {
     const input = document.getElementById('user-input');
     const container = document.getElementById('chat-messages');
     const langSelect = document.getElementById('lang-select');
-    let currentLang = langSelect?.value || 'es'; 
-    
     if (!input || !container || input.value.trim() === "") return;
 
-    const userText = input.value.toLowerCase().trim();
-    container.innerHTML += `<div class="user-msg-container"><p class="user-msg">${input.value}</p></div>`;
-    input.value = ""; 
-    container.scrollTop = container.scrollHeight;
+    const currentLang = langSelect?.value || 'es';
+    const mensaje = input.value.trim();
+    input.value = "";
 
-    const typingId = "typing-" + Date.now();
-    container.innerHTML += `<p class="bot-msg" id="${typingId}">...</p>`;
+    const fila = document.createElement('div');
+    fila.className = 'user-msg-container';
+    const burbuja = document.createElement('p');
+    burbuja.className = 'user-msg';
+    burbuja.textContent = mensaje;
+    fila.appendChild(burbuja);
+    container.appendChild(fila);
+
+    const escribiendo = agregarMensajeBot(container, '...');
 
     setTimeout(() => {
-        document.getElementById(typingId)?.remove();
-        let response = null;
-        let detectedLang = currentLang;
+        escribiendo.remove();
+        const { idioma, respuesta } = buscarRespuesta(mensaje, currentLang);
 
-        // Buscar en todos los idiomas (Detección automática)
-        for (let langKey in botResponses) {
-            for (let wordKey in botResponses[langKey]) {
-                if (userText.includes(wordKey)) {
-                    response = botResponses[langKey][wordKey];
-                    detectedLang = langKey;
-                    break;
-                }
-            }
-            if (response) break;
+        // Si el usuario escribe en otro idioma, actualizar la página
+        if (idioma !== currentLang && langSelect) {
+            langSelect.value = idioma;
+            changeLanguage(idioma);
         }
 
-        // Si cambia el idioma por el chat, actualizar UI
-        if (detectedLang !== currentLang && langSelect) {
-            langSelect.value = detectedLang;
-            changeLanguage(detectedLang);
-        }
-
-        if (!response) response = botResponses[detectedLang]["default"];
-
-        container.innerHTML += `<p class="bot-msg">${response}</p>`;
-        container.scrollTop = container.scrollHeight;
+        agregarMensajeBot(container, respuesta);
     }, 800);
 }
 
@@ -526,21 +766,55 @@ document.addEventListener('DOMContentLoaded', () => {
     const langSelect = document.getElementById('lang-select');
     const savedLang = localStorage.getItem('selectedLanguage') || 'es';
     if (langSelect) {
+        iniciarSelectorIdioma(langSelect);
         langSelect.value = savedLang;
         changeLanguage(savedLang);
         langSelect.addEventListener('change', (e) => changeLanguage(e.target.value));
     }
+    
 
     // Inicializar Modo Oscuro
     const themeBtn = document.getElementById('theme-toggle');
     if (themeBtn) {
-        if (localStorage.getItem('dark-mode') === 'enabled') document.body.classList.add('dark-mode');
-        themeBtn.addEventListener('click', () => {
-            document.body.classList.toggle('dark-mode');
+        const actualizarIcono = () => {
             const icon = themeBtn.querySelector('i');
             const isDark = document.body.classList.contains('dark-mode');
-            icon.classList.replace(isDark ? 'fa-moon' : 'fa-sun', isDark ? 'fa-sun' : 'fa-moon');
+            icon.classList.toggle('fa-sun', isDark);
+            icon.classList.toggle('fa-moon', !isDark);
+        };
+
+        if (localStorage.getItem('dark-mode') === 'enabled') document.body.classList.add('dark-mode');
+        actualizarIcono();
+        themeBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            actualizarIcono();
             localStorage.setItem('dark-mode', isDark ? 'enabled' : 'disabled');
+        });
+    }
+
+    // Menú móvil
+    const header = document.querySelector('.main-header');
+    const menuBtn = document.getElementById('menu-toggle');
+    if (header && menuBtn) {
+        const abrirMenu = (abierto) => {
+            header.classList.toggle('menu-open', abierto);
+            menuBtn.setAttribute('aria-expanded', String(abierto));
+            const icon = menuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars', !abierto);
+            icon.classList.toggle('fa-times', abierto);
+        };
+
+        menuBtn.addEventListener('click', () => abrirMenu(!header.classList.contains('menu-open')));
+        document.querySelectorAll('.nav-menu a').forEach(link => link.addEventListener('click', () => abrirMenu(false)));
+        document.addEventListener('click', (e) => {
+            if (!header.contains(e.target)) abrirMenu(false);
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && header.classList.contains('menu-open')) {
+                abrirMenu(false);
+                menuBtn.focus();
+            }
         });
     }
 
@@ -594,13 +868,14 @@ function guardarMensaje(event, tipo) {
     historial.push(nuevoMensaje);
     localStorage.setItem('mensajes_proyecto', JSON.stringify(historial));
     
-    alert(`¡Solicitud de ${tipo} registrada! Revisa el admin.html`);
+    alert(`¡Solicitud de ${tipo} registrada!`);
     event.target.reset(); 
     
     // Resetear el label del CV (el que cambia de color y texto)
     const labelCv = document.querySelector('[data-key="cv_label"]');
     if(labelCv) {
-        labelCv.innerHTML = `<i class="fas fa-file-pdf"></i> Adjuntar CV (PDF)`;
+        const idioma = document.getElementById('lang-select')?.value || 'es';
+        labelCv.textContent = texts[idioma].cv_label;
         labelCv.style.color = "";
     }
 }

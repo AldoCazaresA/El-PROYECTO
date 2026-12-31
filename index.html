@@ -3,6 +3,10 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="robots" content="index, follow">
+        <meta name="description" content="Agencia digital que crea sitios web, apps y soluciones tecnológicas para impulsar tu negocio.">
+        <meta name="keywords" content="desarrollo web, apps móviles, SEO, tecnología, diseño, marketing digital">
+        <meta name="author" content="EL PROYECTO">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
         <link rel="stylesheet" href="index.css">
         <script src="index.js" defer></script>
@@ -13,13 +17,14 @@
             <div class="logo">
                 <h1>EL PROYECTO</h1>
             </div>
-            <nav class="nav-menu">
+            <nav class="nav-menu" id="nav-menu">
                 <ul>
                     <li><a href="#inicio" data-key="inicio">Inicio</a></li>
                     <li><a href="#historia" data-key="historia">Historia</a></li>
                     <li><a href="#servicios" data-key="servicios">Servicios</a></li>
                     <li><a href="#proyectos" data-key="proyectos">Proyectos</a></li>
                     <li><a href="#testimonios" data-key="testimonios">Testimonios</a></li>
+                    <li class="nav-mobile-only"><a href="contacto.html" data-key="contacto_btn">Contáctanos</a></li>
                 </ul>
             </nav>
             <div class="header-actions">
@@ -32,7 +37,8 @@
                     </select>
                 </div>
                 <button id="theme-toggle" class="btn-theme"><i class="fas fa-moon"></i></button>
-                <button class="btn-login" data-key="contacto_btn" onclick="window.location.href='contacto.html'">Contactanos</button>
+                <button class="btn-login" data-key="contacto_btn" onclick="window.location.href='contacto.html'">Contáctanos</button>
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Menú" aria-expanded="false" aria-controls="nav-menu"><i class="fas fa-bars"></i></button>
             </div>
         </header>
 
@@ -46,7 +52,7 @@
 
             <section id="historia" class="container section">
                 <div class="section-title">
-                    <h2 data-key="historia">Nuestra Historia</h2>
+                    <h2 data-key="hist_title">Nuestra Historia</h2>
                     <hr>
                 </div>
                 <div class="history-grid">
@@ -79,53 +85,95 @@
                     <div class="services-grid">
                         <div class="card">
                             <div class="card-icon">💻</div>
-                            <h3>Web Design</h3>
+                            <h3 data-key="serv_web_title">Web Design</h3>
                             <p data-key="serv_web_desc">Sitios modernos, rápidos y totalmente responsivos.</p>
                         </div>
                         <div class="card">
                             <div class="card-icon">📱</div>
-                            <h3>Apps Móviles</h3>
+                            <h3 data-key="serv_app_title">Apps Móviles</h3>
                             <p data-key="serv_app_desc">Desarrollo nativo para iOS y Android con la mejor UX.</p>
                         </div>
                         <div class="card">
                             <div class="card-icon">🚀</div>
-                            <h3>SEO & Marketing</h3>
+                            <h3 data-key="serv_seo_title">SEO & Marketing</h3>
                             <p data-key="serv_seo_desc">Posicionamos tu marca en los primeros lugares de Google.</p>
                         </div>
                     </div>
                 </div>
             </section>
-                        <section id="proyectos" class="container section">
+
+            <section id="proceso" class="container section">
                 <div class="section-title">
-                    <h2 data-key="proyectos">Proyectos</h2>
+                    <h2 data-key="proc_title">Cómo Trabajamos</h2>
                     <hr>
-                    <p data-key="proyectos_desc">Una muestra de nuestros trabajos más recientes y destacados.</p>
+                    <p data-key="proc_desc">Cuatro pasos para llevar tu idea a un producto funcionando.</p>
                 </div>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="E-commerce">
-                        <div class="project-info">
-                            <h3>E-commerce Pro</h3>
-                            <p data-key="project_1_desc">Plataforma de ventas online.</p>
+                <ol class="process-grid">
+                    <li class="process-step">
+                        <span class="process-number" aria-hidden="true">1</span>
+                        <div>
+                            <h3 data-key="proc_1_title">Diagnóstico</h3>
+                            <p data-key="proc_1_desc">Conversamos sobre tu negocio, tus objetivos y el alcance del proyecto.</p>
                         </div>
-                    </div>
-                    <div class="project-card">
-                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="App Móvil">
-                        <div class="project-info">
-                            <h3>Fitness App</h3>
-                            <p data-key="project_2_desc">Monitoreo de salud en tiempo real.</p>
+                    </li>
+                    <li class="process-step">
+                        <span class="process-number" aria-hidden="true">2</span>
+                        <div>
+                            <h3 data-key="proc_2_title">Diseño</h3>
+                            <p data-key="proc_2_desc">Definimos la estructura y la apariencia, y las ajustamos contigo.</p>
                         </div>
+                    </li>
+                    <li class="process-step">
+                        <span class="process-number" aria-hidden="true">3</span>
+                        <div>
+                            <h3 data-key="proc_3_title">Desarrollo</h3>
+                            <p data-key="proc_3_desc">Construimos tu sitio o app y lo probamos en celular y computadora.</p>
+                        </div>
+                    </li>
+                    <li class="process-step">
+                        <span class="process-number" aria-hidden="true">4</span>
+                        <div>
+                            <h3 data-key="proc_4_title">Entrega y soporte</h3>
+                            <p data-key="proc_4_desc">Publicamos el proyecto y te damos soporte técnico después de la entrega.</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section id="proyectos" class="bg-light section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2 data-key="proyectos">Proyectos</h2>
+                        <hr>
+                        <p data-key="proyectos_desc">Una muestra de nuestros trabajos más recientes y destacados.</p>
                     </div>
-                    <div class="project-card">
-                        <img src="https://images.pexels.com/photos/5900222/pexels-photo-5900222.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Data Analytics">
-                        <div class="project-info">
-                            <h3>Data Analytics</h3>
-                            <p data-key="project_3_desc">Panel de control corporativo.</p>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="E-commerce">
+                            <div class="project-info">
+                                <h3 data-key="project_1_title">E-commerce Pro</h3>
+                                <p data-key="project_1_desc">Plataforma de ventas online.</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="App Móvil">
+                            <div class="project-info">
+                                <h3 data-key="project_2_title">Fitness App</h3>
+                                <p data-key="project_2_desc">Monitoreo de salud en tiempo real.</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <img src="https://images.pexels.com/photos/5900222/pexels-photo-5900222.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Data Analytics">
+                            <div class="project-info">
+                                <h3 data-key="project_3_title">Data Analytics</h3>
+                                <p data-key="project_3_desc">Panel de control corporativo.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </section>
-            <section id="testimonios" class="bg-light section">
+
+            <section id="testimonios" class="section">
                 <div class="container">
                     <div class="section-title">
                         <h2 data-key="test_title">Lo que dicen nuestros clientes</h2>
@@ -145,6 +193,42 @@
                     </div>
                 </div>
             </section>
+
+            <section id="faq" class="bg-light section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2 data-key="faq_title">Preguntas Frecuentes</h2>
+                        <hr>
+                    </div>
+                    <div class="faq-list">
+                        <details class="faq-item" name="faq">
+                            <summary><span data-key="faq_1_q">¿Cuánto tarda un proyecto?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p data-key="faq_1_a">Depende de la complejidad. Una landing page suele tardar 1 semana y una app completa, de 4 a 8 semanas.</p>
+                        </details>
+                        <details class="faq-item" name="faq">
+                            <summary><span data-key="faq_2_q">¿Cuánto cuesta?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p data-key="faq_2_a">El precio depende de cada proyecto. Solicita una cotización en la página de Contacto para recibir un presupuesto exacto.</p>
+                        </details>
+                        <details class="faq-item" name="faq">
+                            <summary><span data-key="faq_3_q">¿Qué métodos de pago aceptan?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p data-key="faq_3_a">Aceptamos transferencia bancaria, tarjeta de crédito o débito y PayPal.</p>
+                        </details>
+                        <details class="faq-item" name="faq">
+                            <summary><span data-key="faq_4_q">¿Los proyectos incluyen garantía?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p data-key="faq_4_a">Sí. Todos nuestros proyectos incluyen garantía técnica y soporte después de la entrega.</p>
+                        </details>
+                        <details class="faq-item" name="faq">
+                            <summary><span data-key="faq_5_q">¿Ofrecen mantenimiento?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p data-key="faq_5_a">Sí. Tenemos planes mensuales para que tu sitio se mantenga actualizado y seguro.</p>
+                        </details>
+                        <details class="faq-item" name="faq">
+                            <summary><span data-key="faq_6_q">¿Me ayudan con el hosting y el dominio?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                            <p data-key="faq_6_a">Sí. Te asesoramos para elegir y registrar tu dominio, y para contratar y configurar el hosting.</p>
+                        </details>
+                    </div>
+                    <p class="faq-more"><span data-key="faq_more">¿Tienes otra duda?</span> <a href="contacto.html" data-key="faq_link">Escríbenos</a></p>
+                </div>
+            </section>
         </main>
 
         <footer class="main-footer">
@@ -155,13 +239,14 @@
                 </div>
 
                 <div class="footer-section links">
-                    <h3 data-key="proyectos">Enlaces</h3>
+                    <h3 data-key="footer_links">Enlaces</h3>
                     <ul>
                         <li><a href="#inicio" data-key="inicio">Inicio</a></li>
                         <li><a href="#servicios" data-key="servicios">Servicios</a></li>
+                        <li><a href="#proceso" data-key="proc_title">Cómo Trabajamos</a></li>
+                        <li><a href="#faq" data-key="faq_title">Preguntas Frecuentes</a></li>
                         <li><a href="contacto.html" data-key="contacto_btn">Contacto</a></li>
                         <li><a href="privacidad.html" data-key="privacidad">Privacidad</a></li>
-                        <li><a href="login.html" data-key="admin">Admin</a></li>
                     </ul>
                 </div>
                 
@@ -170,18 +255,18 @@
 
                 <div class="chatbot-container" id="chatbot">
                     <div class="chatbot-header">
-                        <span>Asistente Virtual</span>
+                        <span data-key="chat_title">Asistente Virtual</span>
                         <button onclick="toggleChat()">×</button>
                     </div>
                     <div class="chatbot-messages" id="chat-messages">
-                        <p class="bot-msg">¡Hola! Selecciona una opción o escribe tu duda:</p>
+                        <p class="bot-msg" data-key="chat_greeting">¡Hola! Selecciona una opción o escribe tu duda:</p>
                         <div class="quick-replies">
                             <button onclick="quickReply('servicios')">Servicios</button>
                             <button onclick="quickReply('contacto')">Contacto</button>
                         </div>
                     </div>
                     <div class="chatbot-input">
-                        <input type="text" id="user-input" placeholder="Escribe un mensaje...">
+                        <input type="text" id="user-input" data-key="chat_placeholder" placeholder="Escribe un mensaje...">
                         <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
                     </div>
                 </div>
