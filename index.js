@@ -640,16 +640,7 @@ function updateQuickReplies(lang) {
    ========================================= */
 window.onscroll = function() {
     const header = document.querySelector(".main-header");
-    if (!header) return;
-    const isDarkMode = document.body.classList.contains('dark-mode');
-    
-    if (window.scrollY > 50) {
-        header.style.padding = "0.5rem 5%";
-        header.style.backgroundColor = isDarkMode ? "#121212" : "#1a252f";
-    } else {
-        header.style.padding = "1rem 5%";
-        header.style.backgroundColor = isDarkMode ? "rgba(18, 18, 18, 0.95)" : "rgba(44, 62, 80, 0.95)";
-    }
+    if (header) header.classList.toggle('scrolled', window.scrollY > 50);
 };
 
 function mostrarFormulario(idFormulario, botonActivo) {

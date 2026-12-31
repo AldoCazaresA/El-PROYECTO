@@ -60,14 +60,17 @@ textarea {
     --border-color: #e0e6ed;
 }
 
-/* 2. Variables Dark Mode */
+/* 2. Variables Dark Mode (azules marinos, a juego con el encabezado) */
 body.dark-mode {
-    --bg-color: #121212;
-    --text-color: #e0e0e0;
-    --card-bg: #1e1e1e;
-    --header-bg: rgba(18, 18, 18, 0.98);
+    --bg-color: #0f1720;
+    --section-alt: #15202b;
+    --text-color: #b6c2cf;
+    --heading-color: #f1f5f9;
+    --muted-color: #8fa1b3;
+    --card-bg: #1e2c3a;
+    --header-bg: #1a252f;
     --accent-color: #5dade2;
-    --border-color: #333333;
+    --border-color: #2f4256;
 }
 
 /* 3. Aplicación Global */
@@ -80,50 +83,93 @@ body {
 /* 4. Componentes y Tarjetas */
 .dark-mode .card,
 .dark-mode .card-form,
-.dark-mode .stat-card {
+.dark-mode .stat-card,
+.dark-mode .project-card,
+.dark-mode .testimonial-card {
     background-color: var(--card-bg);
-    border: 1px solid var(--border-color) !important;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.dark-mode .stat-card {
+    border-bottom: 4px solid #3498db;
 }
 
 .dark-mode .bg-light {
-    background-color: #1a1a1a !important;
+    background-color: var(--section-alt);
 }
 
 /* 5. Inputs y Formularios */
-.dark-mode input,
-.dark-mode select,
-.dark-mode textarea {
-    background-color: #252525;
-    color: #fff;
+.dark-mode .card-form input,
+.dark-mode .card-form select,
+.dark-mode .card-form textarea {
+    background-color: var(--section-alt);
+    color: var(--heading-color);
     border-color: var(--border-color);
 }
 
-.dark-mode input:focus {
-    background-color: #2a2a2a;
+.dark-mode .card-form input:focus,
+.dark-mode .card-form textarea:focus {
+    background-color: var(--bg-color);
     border-color: var(--accent-color);
 }
 
-/* 6. Tipografía y Colores de Texto */
-.dark-mode .section-title h2,
-.dark-mode .stat-number,
-.dark-mode .card h3,
-.dark-mode .form-header h3,
-.dark-mode .history-stats .stat-number {
-    color: #ffffff !important;
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+    color: var(--muted-color);
+    opacity: 1;
 }
 
-.dark-mode .history-text,
-.dark-mode .history-text p,
-.dark-mode .section-title p,
-.dark-mode .card p,
-.dark-mode .hero-content p,
-.dark-mode .form-header p {
-    color: #e0e0e0 !important;
+.dark-mode .input-container > i {
+    color: var(--muted-color);
+}
+
+.dark-mode .form-header {
+    border-bottom-color: var(--border-color);
+}
+
+.dark-mode .filter-nav ul {
+    background: var(--card-bg);
+}
+
+.dark-mode .filter-btn {
+    color: var(--text-color);
+}
+
+/* 6. Tipografía y Colores de Texto */
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode .form-header h3,
+.dark-mode .faq-item summary,
+.dark-mode .stat-number {
+    color: var(--heading-color);
+}
+
+.dark-mode .history-text {
+    color: var(--text-color);
 }
 
 .dark-mode .stat-label {
-    color: #aaaaaa !important;
+    color: var(--muted-color);
+}
+
+/* Chatbot */
+.dark-mode .chatbot-header {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dark-mode .bot-msg {
+    background: var(--border-color);
+    color: var(--heading-color);
+}
+
+.dark-mode .user-msg {
+    background: #1f6fa8;
+}
+
+.dark-mode .chatbot-messages::-webkit-scrollbar-thumb {
+    background: var(--border-color);
 }
 
 /* 7. Navegación e Idioma */
@@ -160,7 +206,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 1rem 5%;
-    background-color: rgba(44, 62, 80, 0.95);
+    background-color: var(--header-bg);
     color: white;
     position: sticky;
     top: 0;
@@ -168,6 +214,12 @@ body {
     backdrop-filter: blur(5px);
     box-shadow: 0 2px 10px rgba(0,0,0,0.2);
     transition: all 0.3s ease;
+}
+
+/* Al bajar, el encabezado se compacta (clase que pone index.js) */
+.main-header.scrolled {
+    padding: 0.5rem 5%;
+    background-color: #1a252f;
 }
 
 .nav-menu ul {
@@ -693,11 +745,6 @@ body {
     color: var(--accent-color);
 }
 
-/* Ajuste Dark Mode para texto descriptivo */
-.dark-mode .section-title p {
-    color: #e0e0e0;
-}
-
 /* =========================================
    TESTIMONIOS
    ========================================= */
@@ -1135,7 +1182,7 @@ body {
     }
 
     .dark-mode .nav-menu {
-        background-color: #1e1e1e;
+        background-color: var(--card-bg);
     }
 
     .menu-open .nav-menu {
