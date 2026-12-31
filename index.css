@@ -113,6 +113,7 @@ body {
     color: #ffffff !important;
 }
 
+.dark-mode .history-text,
 .dark-mode .history-text p,
 .dark-mode .section-title p,
 .dark-mode .card p,
