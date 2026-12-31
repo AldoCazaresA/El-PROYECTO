@@ -103,7 +103,7 @@ const texts = {
         privacy_intro_h: "1. Introducción",
         privacy_intro_p: "En EL PROYECTO nos tomamos muy en serio la protección de sus datos personales. Esta política detalla cómo recopilamos, usamos y protegemos la información que nos proporciona a través de nuestro sitio web y servicios.",
         privacy_data_h: "2. Información que recopilamos",
-        privacy_data_p: "Podemos recopilar información personal como su nombre, correo electrónico y número de teléfono cuando se pone en contacto con nosotros a través de nuestro formulario o el botón de WhatsApp.",
+        privacy_data_p: "Podemos recopilar información personal como su nombre, correo electrónico y número de teléfono cuando se pone en contacto con nosotros a través de nuestro formulario.",
         privacy_use_h: "3. Uso de la información",
         privacy_use_1: "Para responder a sus consultas y proporcionar soporte técnico.",
         privacy_use_2: "Para mejorar la experiencia de usuario en nuestra plataforma.",
@@ -122,7 +122,9 @@ const texts = {
         chat_title: "Asistente Virtual",
         chat_greeting: "¡Hola! Selecciona una opción o escribe tu duda:",
         chat_placeholder: "Escribe un mensaje...",
-        footer_rights: "&copy; 2026 EL PROYECTO - Todos los derechos reservados."
+        footer_rights: "&copy; 2026 EL PROYECTO - Todos los derechos reservados.",
+        demo_notice: "Proyecto de demostración. La empresa, las cifras y los testimonios son ficticios.",
+        demo_alert: "Demo: este formulario no envía información."
     },
 
    en: {
@@ -224,7 +226,7 @@ const texts = {
         privacy_intro_h: "1. Introduction",
         privacy_intro_p: "At EL PROYECTO we take the protection of your personal data very seriously. This policy details how we collect, use, and protect the information you provide through our website and services.",
         privacy_data_h: "2. Information We Collect",
-        privacy_data_p: "We may collect personal information such as your name, email, and phone number when you contact us via our form or WhatsApp button.",
+        privacy_data_p: "We may collect personal information such as your name, email, and phone number when you contact us via our form.",
         privacy_use_h: "3. Use of Information",
         privacy_use_1: "To respond to your inquiries and provide technical support.",
         privacy_use_2: "To improve the user experience on our platform.",
@@ -243,7 +245,9 @@ const texts = {
         chat_title: "Virtual Assistant",
         chat_greeting: "Hi! Choose an option or type your question:",
         chat_placeholder: "Type a message...",
-        footer_rights: "&copy; 2026 EL PROYECTO - All rights reserved."
+        footer_rights: "&copy; 2026 EL PROYECTO - All rights reserved.",
+        demo_notice: "Demo project. The company, figures and testimonials are fictitious.",
+        demo_alert: "Demo: this form does not send any information."
     },
 
     fr: {
@@ -347,7 +351,7 @@ const texts = {
         privacy_intro_h: "1. Introduction",
         privacy_intro_p: "Chez EL PROYECTO, nous prenons très au sérieux la protection de vos données personnelles. Cette politique détaille comment nous collectons, utilisons et protégeons les informations que vous nous fournissez via notre site web et nos services.",
         privacy_data_h: "2. Informations collectées",
-        privacy_data_p: "Nous pouvons collecter des informations personnelles telles que votre nom, votre adresse e-mail et votre numéro de téléphone lorsque vous nous contactez via notre formulaire ou le bouton WhatsApp.",
+        privacy_data_p: "Nous pouvons collecter des informations personnelles telles que votre nom, votre adresse e-mail et votre numéro de téléphone lorsque vous nous contactez via notre formulaire.",
         privacy_use_h: "3. Utilisation des informations",
         privacy_use_1: "Pour répondre à vos demandes et fournir un support technique.",
         privacy_use_2: "Pour améliorer l'expérience utilisateur sur notre plateforme.",
@@ -366,7 +370,9 @@ const texts = {
         chat_title: "Assistant virtuel",
         chat_greeting: "Bonjour ! Choisissez une option ou écrivez votre question :",
         chat_placeholder: "Écrivez un message...",
-        footer_rights: "&copy; 2026 EL PROYECTO - Tous droits réservés."
+        footer_rights: "&copy; 2026 EL PROYECTO - Tous droits réservés.",
+        demo_notice: "Projet de démonstration. L'entreprise, les chiffres et les témoignages sont fictifs.",
+        demo_alert: "Démo : ce formulaire n'envoie aucune information."
     }
 };
 
@@ -376,12 +382,12 @@ const botResponses = {
         "servicios": "Ofrecemos Diseño Web, Apps Móviles y SEO. ¿Te interesa alguno en específico?",
         "precio": "Los precios dependen de cada proyecto. Puedes solicitar una cotización en la sección de Contacto.",
         "web": "Nuestros sitios web son responsivos y optimizados para Google.",
-        "contacto": "Puedes escribirnos por WhatsApp o llenar el formulario en nuestra página de Contacto.",
+        "contacto": "Puedes llenar el formulario en nuestra página de Contacto.",
         "gracias": "¡De nada! Estoy aquí para ayudar.",
         "proyectos": "Contamos con una amplia gama de proyectos exitosos. ¡Revisa nuestra sección de Proyectos!",
         "ubicacion": "Nuestra oficina central está en Monterrey, Nuevo León, pero trabajamos con clientes de todo el mundo.",
         "horario": "Nuestro equipo está disponible de lunes a viernes, de 9:00 AM a 6:00 PM.",
-        "cotizacion": "Para darte un presupuesto exacto, por favor llena el formulario en la sección de 'Contacto' o envíanos un WhatsApp.",
+        "cotizacion": "Para darte un presupuesto exacto, por favor llena el formulario en la sección de 'Contacto'.",
         "tiempo": "El tiempo de entrega depende de la complejidad. Una landing page suele tardar 1 semana, mientras que una App completa de 4 a 8 semanas.",
         "equipo": "Somos un grupo de desarrolladores, diseñadores y expertos en marketing apasionados por la tecnología.",
         "mantenimiento": "Sí, ofrecemos planes de mantenimiento mensual para asegurar que tu sitio siempre esté actualizado y seguro.",
@@ -414,12 +420,12 @@ const botResponses = {
         "services": "We offer Web Design, Mobile Apps, and SEO. Are you interested in any of these?",
         "price": "Prices depend on each project. You can request a quote in the Contact section.",
         "web": "Our websites are responsive and Google-optimized.",
-        "contact": "You can reach us via WhatsApp or by filling out the form on our Contact page.",
+        "contact": "You can reach us by filling out the form on our Contact page.",
         "thanks": "You're welcome! I'm here to help.",
         "projects": "We have a wide range of successful projects. Check out our Projects section!",
         "location": "Our main office is in Monterrey, Nuevo Leon, but we work with clients worldwide.",
         "schedule": "Our team is available Monday to Friday, from 9:00 AM to 6:00 PM.",
-        "quote": "For an accurate quote, please fill out the 'Contact' form or send us a WhatsApp message.",
+        "quote": "For an accurate quote, please fill out the 'Contact' form.",
         "time": "Delivery time depends on complexity. A landing page takes 1 week, while an App takes 4-8 weeks.",
         "team": "We are a group of developers and designers passionate about technology.",
         "maintenance": "Yes, we offer monthly maintenance to keep your site updated and secure.",
@@ -454,12 +460,12 @@ const botResponses = {
         "services": "Nous proposons du Design Web, des Apps Mobiles et du SEO. Êtes-vous intéressé ?",
         "prix": "Les prix dépendent de chaque projet. Demandez un devis dans la section Contact.",
         "web": "Nos sites web sont responsifs et optimisés pour Google.",
-        "contact": "Contactez-nous via WhatsApp ou remplissez le formulaire sur notre page Contact.",
+        "contact": "Remplissez le formulaire sur notre page Contact.",
         "merci": "De rien ! Je suis là pour vous aider.",
         "projets": "Nous avons de nombreux projets réussis. Consultez notre section Projets !",
         "emplacement": "Notre bureau est à Monterrey, Mexique, mais nous travaillons dans le monde entier.",
         "horaire": "Notre équipe est disponible du lundi au vendredi, de 9h00 à 18h00.",
-        "devis": "Pour un devis précis, remplissez le formulaire de 'Contact' ou envoyez un WhatsApp.",
+        "devis": "Pour un devis précis, remplissez le formulaire de 'Contact'.",
         "temps": "Le délai dépend de la complexité. 1 semaine pour une landing page, 4-8 semaines pour une App.",
         "equipe": "Nous sommes un groupe de développeurs et designers passionnés par la technologie.",
         "maintenance": "Oui, nous offrons une maintenance mensuelle pour garder votre site sécurisé.",
@@ -859,7 +865,7 @@ function guardarMensaje(event, tipo) {
     historial.push(nuevoMensaje);
     localStorage.setItem('mensajes_proyecto', JSON.stringify(historial));
     
-    alert(`¡Solicitud de ${tipo} registrada!`);
+    alert(texts[document.getElementById('lang-select')?.value || 'es'].demo_alert);
     event.target.reset(); 
     
     // Resetear el label del CV (el que cambia de color y texto)
